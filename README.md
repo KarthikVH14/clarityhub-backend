@@ -67,6 +67,17 @@ mvn spring-boot:run
 
 Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
 
+##  Future Enhancements
+- Dockerize and deploy with Kubernetes
+- Integrate Prometheus + Grafana for monitoring
+- Modularize into microservices + add role-based access control
+
+ 
+ ##  Tech Stack
+- Java 17 • Spring Boot • Maven  
+- MySQL • JWT • REST APIs
+
+- 
 📜 License
  
 This project is licensed under the MIT License.
